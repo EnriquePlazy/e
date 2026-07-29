@@ -1,0 +1,690 @@
+newmtl Connectorposition2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.396078 0.396078 0.396078 
+
+d 1
+
+Ns 0
+
+map_Ka Connectorposition2_diff.png
+map_Kd Connectorposition2_diff.png
+map_d Connectorposition2_diff.png
+
+newmtl Spawnlocation1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Meshpart1Mtl
+Material Color
+Ka 0.353741 0.363604 0.420508
+Kd 0.353741 0.363604 0.420508
+Ks 0.235827 0.242403 0.280339 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Part1Mtl
+Material Color
+Ka 0.230998 0.234895 0.271577
+Kd 0.230998 0.234895 0.271577
+Ks 0.153999 0.156597 0.181052 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Part127Mtl
+Material Color
+Ka 0.2468 0.2468 0.238828
+Kd 0.2468 0.2468 0.238828
+Ks 0.0232283 0.0232283 0.0224779 
+
+d 1
+
+Ns 0
+
+map_Ka Part127_diff.png
+map_Kd Part127_diff.png
+map_d Part127_diff.png
+
+map_Bump Part127_nmap.png
+
+map_Ns Part127_spec.png
+
+newmtl Locker1Mtl
+Material Color
+Ka 0.0511221 0.0677246 0.0986892
+Kd 0.0511221 0.0677246 0.0986892
+Ks 0.0202483 0.0268243 0.0390887 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Lockerdoor1Mtl
+Material Color
+Ka 0.0134734 0.018913 0.0315514
+Kd 0.0134734 0.018913 0.0315514
+Ks 0.00533652 0.00749103 0.0124968 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Handle1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.147981 0.145991 0.152005 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Part34Mtl
+Material Color
+Ka 0.20471 0.201096 0.212044
+Kd 0.20471 0.201096 0.212044
+Ks 0.136473 0.134064 0.141363 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Part7Mtl
+Material Color
+Ka 0.103634 0.108711 0.14198
+Kd 0.103634 0.108711 0.14198
+Ks 0.00447049 0.0046895 0.00612464 
+
+d 1
+
+Ns 0
+
+map_Ka Part7_diff.png
+map_Kd Part7_diff.png
+map_d Part7_diff.png
+
+map_Bump Part7_nmap.png
+
+map_Ns Part7_spec.png
+
+newmtl Part11Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.00538098 0.00491424 0.00526213 
+
+d 1
+
+Ns 0
+
+map_Ka Part7_diff.png
+map_Kd Part7_diff.png
+map_d Part7_diff.png
+
+map_Bump Part7_nmap.png
+
+map_Ns Part7_spec.png
+
+newmtl Part8Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0161167 0.0159 0.016555 
+
+d 1
+
+Ns 0
+
+map_Ka Part7_diff.png
+map_Kd Part7_diff.png
+map_d Part7_diff.png
+
+map_Bump Part7_nmap.png
+
+map_Ns Part7_spec.png
+
+newmtl Lighthighlight1Mtl
+Material Color
+Ka 0.487765 0.453456 0.302126
+Kd 0.487765 0.453456 0.302126
+Ks 0.0439945 0.0409 0.0272505 
+
+d 0.0627451
+
+Ns 0
+
+rbx_doublesided 1
+
+newmtl Part13Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.249077 0.245727 0.25585 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Part52Mtl
+Material Color
+Ka 0.7593 0.7593 0.7593
+Kd 0.7593 0.7593 0.7593
+Ks 0.0476423 0.0476423 0.0476423 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Part17Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.0831606 0.0759473 0.0813238 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Part18Mtl
+Material Color
+Ka 0.409826 0.409826 0.297653
+Kd 0.409826 0.409826 0.297653
+Ks 0.0369647 0.0369647 0.0268471 
+
+d 1
+
+Ns 0
+
+newmtl Part32Mtl
+Material Color
+Ka 0.0677246 0.315763 0.0677246
+Kd 0.0677246 0.315763 0.0677246
+Ks 0.00610849 0.0284806 0.00610849 
+
+d 1
+
+Ns 0
+
+newmtl Door1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.666667 0.666667 0.666667 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Part33Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.0590181 0.0590181 0.0590181 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Meshpart3Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart3_diff.png
+map_Kd Meshpart3_diff.png
+map_d Meshpart3_diff.png
+
+newmtl Meshpart4Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Meshpart4_diff.png
+map_Kd Meshpart4_diff.png
+map_d Meshpart4_diff.png
+
+newmtl Spawnlocation2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Spawnlocation2_diff.png
+map_Kd Spawnlocation2_diff.png
+map_d Spawnlocation2_diff.png
+
+newmtl Part36Mtl
+Material Color
+Ka 0.20471 0.201096 0.212044
+Kd 0.20471 0.201096 0.212044
+Ks 0.0104362 0.0102519 0.0108101 
+
+d 1
+
+Ns 0
+
+map_Ka Part36_diff.png
+map_Kd Part36_diff.png
+map_d Part36_diff.png
+
+map_Bump Part36_nmap.png
+
+map_Ns Part36_spec.png
+
+newmtl Part46Mtl
+Material Color
+Ka 0.176774 0.176774 0.176774
+Kd 0.176774 0.176774 0.176774
+Ks 0.11785 0.11785 0.11785 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Floor1Mtl
+Material Color
+Ka 0.464741 0.425905 0.453456
+Kd 0.464741 0.425905 0.453456
+Ks 0.0200477 0.0183724 0.0195609 
+
+d 1
+
+Ns 0
+
+map_Ka Part7_diff.png
+map_Kd Part7_diff.png
+map_d Part7_diff.png
+
+map_Bump Part7_nmap.png
+
+map_Ns Part7_spec.png
+
+newmtl Part64Mtl
+Material Color
+Ka 0.0600316 0.0600316 0.0619075
+Kd 0.0600316 0.0600316 0.0619075
+Ks 0.00400211 0.00400211 0.00412717 
+
+d 1
+
+Ns 47
+
+map_Ka Part64_diff.png
+map_Kd Part64_diff.png
+map_d Part64_diff.png
+
+map_Bump Part64_nmap.png
+
+map_Ns Part64_spec.png
+
+newmtl Part65Mtl
+Material Color
+Ka 0.315763 0.311181 0.325037
+Kd 0.315763 0.311181 0.325037
+Ks 0.210509 0.207454 0.216691 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Handle4Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.249077 0.245727 0.25585 
+
+d 1
+
+Ns 255
+
+map_Ka Handle4_diff.png
+map_Kd Handle4_diff.png
+map_d Handle4_diff.png
+
+newmtl Light1Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.0848385 0.0848385 0.0848385 
+
+d 1
+
+Ns 0
+
+newmtl Button2Mtl
+Material Color
+Ka 0.420508 0.373615 0.353741
+Kd 0.420508 0.373615 0.353741
+Ks 0.166554 0.147981 0.140109 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Back1Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.0494072 0.0451216 0.0483159 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Button3Mtl
+Material Color
+Ka 0.197516 0.197516 0.197516
+Kd 0.197516 0.197516 0.197516
+Ks 0.078232 0.078232 0.078232 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Button4Mtl
+Material Color
+Ka 0.373615 0.0677246 0.0677246
+Kd 0.373615 0.0677246 0.0677246
+Ks 0.147981 0.0268243 0.0268243 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Neon1Mtl
+Material Color
+Ka 0 0 0
+Kd 0 0 0
+Ks 0 0 0 
+
+d 1
+
+Ns 0
+
+newmtl Glass1Mtl
+Material Color
+Ka 0.173439 0.170138 0.176774
+Kd 0.173439 0.170138 0.176774
+Ks 0.0340077 0.0333605 0.0346616 
+
+d 0.501961
+
+Ns 255
+
+map_Bump Glass1_nmap.png
+
+map_Ns Glass1_spec.png
+
+newmtl Light3Mtl
+Material Color
+Ka 0.523443 0.523443 0.523443
+Kd 0.523443 0.523443 0.523443
+Ks 0.0472125 0.0472125 0.0472125 
+
+d 1
+
+Ns 0
+
+newmtl Part111Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.124741 0.113921 0.121986 
+
+d 0.501961
+
+Ns 0
+
+map_Ka Part111_diff.png
+map_Kd Part111_diff.png
+map_d Part111_diff.png
+
+map_Bump Part111_nmap.png
+
+map_Ns Part111_spec.png
+
+newmtl Vent1Mtl
+Material Color
+Ka 0.297653 0.275833 0.293216
+Kd 0.297653 0.275833 0.293216
+Ks 0.198435 0.183889 0.195477 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Part147Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000233231 0.000233231 0.000233231 
+
+d 1
+
+Ns 0
+
+newmtl Part186Mtl
+Material Color
+Ka 0.193972 0.193972 0.20471
+Kd 0.193972 0.193972 0.20471
+Ks 0.129315 0.129315 0.136473 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+newmtl Part456Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.249077 0.245727 0.25585 
+
+d 1
+
+Ns 255
+
+map_Ka Meshpart1_diff.png
+map_Kd Meshpart1_diff.png
+map_d Meshpart1_diff.png
+
+map_Bump Meshpart1_nmap.png
+
+map_Ns Meshpart1_spec.png
+
+rbx_doublesided 1
+
+newmtl Connectorposition1Mtl
+Material Color
+Ka 0.517401 0.399293 0.311181
+Kd 0.517401 0.399293 0.311181
+Ks 0.204932 0.158151 0.123252 
+
+d 1
+
+Ns 0
+
+map_Ka Locker1_diff.png
+map_Kd Locker1_diff.png
+map_d Locker1_diff.png
+
+map_Bump Locker1_nmap.png
+
+newmtl Part507Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.024459 0.0223374 0.0239188 
+
+d 1
+
+Ns 255
+
+map_Bump Glass1_nmap.png
+
+map_Ns Glass1_spec.png
+
